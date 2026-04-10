@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-dark-900 text-white font-body;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2300f5ff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-800;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-neon-cyan/30 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-neon-cyan/60;
+  }
+}
+
+@layer components {
+  .neon-text {
+    @apply text-neon-cyan;
+    text-shadow: 0 0 10px rgba(0, 245, 255, 0.5), 0 0 20px rgba(0, 245, 255, 0.3);
+  }
+
+  .neon-text-purple {
+    @apply text-neon-purple;
+    text-shadow: 0 0 10px rgba(191, 0, 255, 0.5), 0 0 20px rgba(191, 0, 255, 0.3);
+  }
+
+  .neon-text-pink {
+    @apply text-neon-pink;
+    text-shadow: 0 0 10px rgba(255, 0, 128, 0.5), 0 0 20px rgba(255, 0, 128, 0.3);
+  }
+
+  .neon-border {
+    border: 1px solid rgba(0, 245, 255, 0.3);
+    box-shadow: 0 0 10px rgba(0, 245, 255, 0.1), inset 0 0 10px rgba(0, 245, 255, 0.05);
+  }
+
+  .neon-border-purple {
+    border: 1px solid rgba(191, 0, 255, 0.3);
+    box-shadow: 0 0 10px rgba(191, 0, 255, 0.1), inset 0 0 10px rgba(191, 0, 255, 0.05);
+  }
+
+  .card {
+    @apply bg-dark-600 rounded-xl neon-border transition-all duration-300;
+  }
+
+  .card:hover {
+    border-color: rgba(0, 245, 255, 0.6);
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.2), inset 0 0 20px rgba(0, 245, 255, 0.05);
+    transform: translateY(-2px);
+  }
+
+  .btn-primary {
+    @apply font-display text-sm font-semibold tracking-wider uppercase
+           bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/40
+           px-6 py-2.5 rounded-lg transition-all duration-200
+           hover:bg-neon-cyan/20 hover:border-neon-cyan hover:shadow-neon
+           active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply font-display text-sm font-semibold tracking-wider uppercase
+           bg-neon-purple/10 text-neon-purple border border-neon-purple/40
+           px-6 py-2.5 rounded-lg transition-all duration-200
+           hover:bg-neon-purple/20 hover:border-neon-purple hover:shadow-neon-purple
+           active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply font-display text-sm font-semibold tracking-wider uppercase
+           bg-red-500/10 text-red-400 border border-red-500/40
+           px-6 py-2.5 rounded-lg transition-all duration-200
+           hover:bg-red-500/20 hover:border-red-500
+           active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-success {
+    @apply font-display text-sm font-semibold tracking-wider uppercase
+           bg-neon-green/10 text-neon-green border border-neon-green/40
+           px-6 py-2.5 rounded-lg transition-all duration-200
+           hover:bg-neon-green/20 hover:border-neon-green
+           active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .input-field {
+    @apply w-full bg-dark-700 border border-white/10 text-white rounded-lg
+           px-4 py-3 font-body text-base outline-none transition-all duration-200
+           placeholder:text-white/30 focus:border-neon-cyan/50 focus:ring-1 focus:ring-neon-cyan/20;
+  }
+
+  .label {
+    @apply block text-xs font-mono text-neon-cyan/70 uppercase tracking-widest mb-1.5;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded text-xs font-mono tracking-wide;
+  }
+
+  .badge-cyan {
+    @apply badge bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/20;
+  }
+
+  .badge-purple {
+    @apply badge bg-neon-purple/10 text-neon-purple border border-neon-purple/20;
+  }
+
+  .badge-green {
+    @apply badge bg-neon-green/10 text-neon-green border border-neon-green/20;
+  }
+
+  .badge-red {
+    @apply badge bg-red-500/10 text-red-400 border border-red-500/20;
+  }
+
+  .badge-yellow {
+    @apply badge bg-yellow-400/10 text-yellow-400 border border-yellow-400/20;
+  }
+
+  .section-title {
+    @apply font-display text-2xl md:text-3xl font-bold tracking-wider neon-text uppercase;
+  }
+
+  .modal-overlay {
+    @apply fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4;
+  }
+
+  .modal-box {
+    @apply bg-dark-700 rounded-2xl neon-border w-full max-w-lg max-h-[90vh] overflow-y-auto;
+  }
+
+  .stat-card {
+    @apply card p-6 text-center;
+  }
+}
+
+/* Scanline effect */
+.scanlines::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+}
+
+/* Glitch animation for title */
+@keyframes glitch {
+  0%, 100% { text-shadow: 2px 0 #00f5ff, -2px 0 #ff0080; }
+  25% { text-shadow: -2px 0 #00f5ff, 2px 0 #ff0080; }
+  50% { text-shadow: 2px 2px #bf00ff, -2px -2px #00f5ff; }
+  75% { text-shadow: -2px 2px #ff0080, 2px -2px #bf00ff; }
+}
+
+.glitch {
+  animation: glitch 3s infinite;
+}
+
+/* Order status pills */
+.status-placed { @apply badge-yellow; }
+.status-delivered { @apply badge-green; }
+.status-cancelled { @apply badge-red; }
+
+/* Loading spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(0, 245, 255, 0.1);
+  border-top-color: #00f5ff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Dropdown fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Smooth page transitions */
+.page-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}

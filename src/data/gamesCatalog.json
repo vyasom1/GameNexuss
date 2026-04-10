@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ds-remastered",
+    "name": "Dark Souls Remastered",
+    "price": "0.04",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/capsule_616x353.jpg",
+    "genre": "Action RPG",
+    "description": "The classic that started it all - remastered in stunning detail"
+  },
+  {
+    "id": "ds2-scholar",
+    "name": "Dark Souls II: Scholar of the First Sin",
+    "price": "0.035",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/335300/capsule_616x353.jpg",
+    "genre": "Action RPG",
+    "description": "Enhanced version of the second chapter in the trilogy"
+  },
+  {
+    "id": "ds3",
+    "name": "Dark Souls III",
+    "price": "0.05",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
+    "genre": "Action RPG",
+    "description": "The epic conclusion to the Dark Souls trilogy"
+  },
+  {
+    "id": "ds3-ashes",
+    "name": "Dark Souls III: Ashes of Ariandel",
+    "price": "0.015",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/463270/capsule_616x353.jpg",
+    "genre": "Action RPG DLC",
+    "description": "First DLC expansion for Dark Souls III"
+  },
+  {
+    "id": "ds3-ringed",
+    "name": "Dark Souls III: The Ringed City",
+    "price": "0.02",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/506170/capsule_616x353.jpg",
+    "genre": "Action RPG DLC",
+    "description": "Final chapter in the Dark Souls saga"
+  },
+  {
+    "id": "demons-souls",
+    "name": "Demon's Souls",
+    "price": "0.055",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0614/YhGGMBRCuoobSMrWMBkfHgch.png",
+    "genre": "Action RPG",
+    "description": "The original soulslike masterpiece, reborn for PS5"
+  },
+  {
+    "id": "bloodborne",
+    "name": "Bloodborne",
+    "price": "0.07",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2618/mADhehFDnSDisFGRF3hbvJDQ.png",
+    "genre": "Action RPG",
+    "description": "Gothic horror action RPG - PlayStation exclusive"
+  },
+  {
+    "id": "elden-ring",
+    "name": "Elden Ring",
+    "price": "0.08",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg",
+    "genre": "Open World Action RPG",
+    "description": "FromSoftware's open world masterpiece"
+  },
+  {
+    "id": "sekiro",
+    "name": "Sekiro: Shadows Die Twice",
+    "price": "0.06",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg",
+    "genre": "Action Adventure",
+    "description": "Brutal samurai action with precise combat"
+  },
+  {
+    "id": "armored-core",
+    "name": "Armored Core VI: Fires of Rubicon",
+    "price": "0.065",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg",
+    "genre": "Mech Action",
+    "description": "High-octane mech combat returns"
+  },
+  {
+    "id": "elden-dlc",
+    "name": "Elden Ring: Shadow of the Erdtree",
+    "price": "0.04",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2778580/capsule_616x353.jpg",
+    "genre": "Action RPG DLC",
+    "description": "Massive expansion for the Lands Between"
+  },
+  {
+    "id": "elden-deluxe",
+    "name": "Elden Ring Deluxe Edition",
+    "price": "0.11",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2921560/capsule_616x353.jpg",
+    "genre": "Action RPG Bundle",
+    "description": "Complete Elden Ring experience with DLC"
+  }
+]
