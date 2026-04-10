@@ -1,5 +1,5 @@
 import { ethers } from 'ethers';
-import ShopABI from '../artifacts/contracts/Shop.sol/Shop.json';
+import ShopABI from './ShopABI.json';
 import contractAddress from './contractAddress.json';
 
 const SHOP_ADDRESS = contractAddress.shopAddress;

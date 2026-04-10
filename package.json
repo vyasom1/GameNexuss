@@ -2,6 +2,7 @@
   "name": "web3-game-shop",
   "version": "1.0.0",
   "private": true,
+  "homepage": ".",
   "dependencies": {
     "@cometchat-pro/chat": "^3.0.13",
     "ethers": "^6.7.1",
