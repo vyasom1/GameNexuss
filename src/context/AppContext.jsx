@@ -117,7 +117,7 @@ export const AppProvider = ({ children }) => {
     setProducts(prods);
     const sts = await shopService.fetchStats();
     setStats(sts);
-  }, []);
+  }, [setProducts, setStats]);
 
   const addProduct = async (data) => {
     setTxLoading(true);

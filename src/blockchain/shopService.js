@@ -82,22 +82,41 @@ export const fetchProducts = async () => {
     const formatted = raw.map(formatProduct);
     console.log('Formatted products:', formatted.length, formatted);
     return formatted;
-  } catch (err) {
-    console.error('fetchProducts error:', err);
-    throw err;
   }
 };
 
 export const fetchProduct = async (id) => {
-  const contract = await getContract();
-  const raw = await contract.getProduct(id);
-  return formatProduct(raw);
+  try {
+    const contract = await getContract();
+    const raw = await contract.getProduct(id);
+    return formatProduct(raw);
+  } catch (error) {
+    console.error('fetchProduct error:', error);
+    if (error.code === -32002 || error.message.includes('too many errors')) {
+      throw new Error('RPC endpoint is busy. Please refresh the page and try again.');
+    }
+    if (error.message.includes('BAD_DATA') || error.message.includes('could not decode result data')) {
+      throw new Error('Contract synchronization error. Please refresh the page.');
+    }
+    throw error;
+  }
 };
 
 export const fetchSellerProducts = async (address) => {
-  const contract = await getContract();
-  const raw = await contract.getSellerProducts(address);
-  return raw.map(formatProduct);
+  try {
+    const contract = await getContract();
+    const raw = await contract.getSellerProducts(address);
+    return raw.map(formatProduct);
+  } catch (error) {
+    console.error('fetchSellerProducts error:', error);
+    if (error.code === -32002 || error.message.includes('too many errors')) {
+      throw new Error('RPC endpoint is busy. Please refresh the page and try again.');
+    }
+    if (error.message.includes('BAD_DATA') || error.message.includes('could not decode result data')) {
+      throw new Error('Contract synchronization error. Please refresh the page.');
+    }
+    throw error;
+  }
 };
 
 export const createProduct = async ({ name, description, price, stock, imageUrl }) => {
